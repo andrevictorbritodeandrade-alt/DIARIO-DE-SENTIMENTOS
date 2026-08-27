@@ -1,0 +1,6 @@
+{
+  "name": "Diário de Sentimentos · TDAH & TEA",
+  "description": "Diário de registro emocional e acompanhamento de humor adaptado para TDAH e TEA, com sincronização Firebase, histórico e evolução gráfica.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
